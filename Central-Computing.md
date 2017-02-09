@@ -58,9 +58,12 @@ Communication was facilitated with boost::asio. Boost is a great cross platform 
 * Designed to run in its own thread, to decrease wasted time on blocking I/O (Since even with asynchronous design, there is time wasted waiting)
 
 # Create system to log data
+
+### Description:
+Storing all of the sensor data and actions taken is critical when something goes wrong and we need to see what happened. All incoming data is stored in LabVIEW already, but in case of network disconnect it needs to be stored locally on the BBB.
+
 ### Tasks:
-* blah
-* blah
+* Create a logging system that allows input of sensor data, and active commands. What should be written to the file is everything the BBB sees and does. 
 
 # Create simulation suite
 ### Tasks:
