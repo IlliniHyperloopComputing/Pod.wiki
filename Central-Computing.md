@@ -46,11 +46,16 @@ This is a Finite State machine that will be running on the BeagleBone Black. Ess
 # Rewrite Server Thread
 
 ### Description:
-The old `server.cpp` and `server.h` enabled 2-way asynchronous communication over TCP, and surprisingly never had any problems, and was one of the most reliable parts of Pod1 software. But it is time to rewrite it, into a much neater and readable form. Boost is a good library to use for communication. It allowed non blocking network calls and was relatively easy to work with. TCP is a solid choice too. Some teams have created their own network protocol and implemented that to allow for a speed advantage, since ideally you have a protocol between UDP and TCP. But TCP is solid, already implemented for us, Boost supports it, LabVIEW supports it, and its fast enough. 
+The old `server.cpp` and `server.h` enabled 2-way asynchronous communication over TCP, and surprisingly never had any problems, and was one of the most reliable parts of Pod1 software. But it is time to rewrite it, into a much neater and readable form. 
 
-There were
+Communication was facilitated with boost::asio. Boost is a great cross platform library in general, and its networking libraries are easy enough to use. boost::asio (ASync I/O) works great for non-blocking TCP. Some teams have created their own network protocol and implemented that to allow for a speed advantage, since ideally you have a protocol between UDP and TCP. But TCP is solid, already implemented for us, Boost supports it, LabVIEW supports it, and its fast enough. 
+
 ### Tasks:
 * Create two separate classes: `server.h` and `connection.h`, and their corresponding implementations. Server handles the connections, Connections handle the data flow.
+
+### Requirements:
+* Should work as reliably as old server
+* Designed to run in its own thread, to decrease wasted time on blocking I/O (Since even with asynchronous design, there is time wasted waiting)
 
 # Create system to log data
 ### Tasks:
@@ -64,10 +69,8 @@ There were
 
 # Measure Network use
 ### Tasks:
-* blah
-* blah
+* Once server and sensors are implemented, measure how much data is actually being transferred (not just plain text, but TCP protocol too) over the network. Must be less than 5 megabits/second, to satisfy SpaceX requirements.
 
 # Measure Control latency
 ### Tasks:
-* blah
-* blah
+* Once Server and fsm are implemented, measure how long it takes a command sent from LabVIEW to affect change (actuating brakes, changing states, ect...)
