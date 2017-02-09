@@ -1,14 +1,14 @@
 # Illini Hyperloop Projects
 
-* Central Computing
-  * State Machine
-  * Connection to XMEGAs
-  * Rework Sensor Thread
-  * Changes/ rewrite Server Thread
-  * Logging data
-  * Simulation of data
-  * Measuring Network use
-  * Measuring Control latency
+* [[Central Computing|central computing]]
+  * [State Machine](https://github.com/IlliniHyperloopComputing/Pod/wiki/Central-Computing#state-machine)
+  * [Connection to XMEGAs](https://github.com/IlliniHyperloopComputing/Pod/wiki/Central-Computing#connection-to-xmegas)
+  * [Rework Sensor Thread](https://github.com/IlliniHyperloopComputing/Pod/wiki/Central-Computing#rewrite-sensor-thread)
+  * [Changes/ rewrite Server Thread](https://github.com/IlliniHyperloopComputing/Pod/wiki/Central-Computing#rewrite-server-thread)
+  * [Logging data](https://github.com/IlliniHyperloopComputing/Pod/wiki/Central-Computing#create-system-to-log-data)
+  * [Simulation of data](https://github.com/IlliniHyperloopComputing/Pod/wiki/Central-Computing#create-simulation-suite)
+  * [Measuring Network use](https://github.com/IlliniHyperloopComputing/Pod/wiki/Central-Computing#measure-network-use)
+  * [Measuring Control latency](https://github.com/IlliniHyperloopComputing/Pod/wiki/Central-Computing#measure-control-latency)
 * LabVIEW
   * Desktop with large monitor
   * Change UI to fit larger monitor
