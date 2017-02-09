@@ -38,10 +38,10 @@ This is a Finite State machine that will be running on the BeagleBone Black. Ess
 
 # Rewrite Sensor Thread
 ### Tasks:
+* Mark you need to fill this in
 
 ###Requirements:
-* blah
-* blah
+* Mark
 
 # Rewrite Server Thread
 
@@ -67,8 +67,8 @@ Storing all of the sensor data and actions taken is critical when something goes
 
 # Create simulation suite
 ### Tasks:
-* blah
-* blah
+* Mark needs to fill this in
+
 
 # Measure Network use
 ### Tasks:
