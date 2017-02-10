@@ -1,8 +1,8 @@
 # Illini Hyperloop Projects
 
 * [[Central Computing|central computing]]
-  * [State Machine](https://github.com/IlliniHyperloopComputing/Pod/wiki/Central-Computing#state-machine)
-  * [Connection to XMEGAs](https://github.com/IlliniHyperloopComputing/Pod/wiki/Central-Computing#connection-to-xmegas)
+  * [State Machine](https://github.com/IlliniHyperloopComputing/Pod/projects/1)
+  * [Connection to XMEGAs](https://github.com/IlliniHyperloopComputing/Pod/projects/2)
   * [Rework Sensor Thread](https://github.com/IlliniHyperloopComputing/Pod/wiki/Central-Computing#rewrite-sensor-thread)
   * [Changes/ rewrite Server Thread](https://github.com/IlliniHyperloopComputing/Pod/wiki/Central-Computing#rewrite-server-thread)
   * [Logging data](https://github.com/IlliniHyperloopComputing/Pod/wiki/Central-Computing#create-system-to-log-data)
