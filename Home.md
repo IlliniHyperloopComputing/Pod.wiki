@@ -9,7 +9,7 @@
   * [Simulation of data](https://github.com/IlliniHyperloopComputing/Pod/wiki/Central-Computing#create-simulation-suite)
   * [Measuring Network use](https://github.com/IlliniHyperloopComputing/Pod/projects/5)
   * [Measuring Control latency](https://github.com/IlliniHyperloopComputing/Pod/projects/5)
-* LabVIEW
+* [LabVIEW](https://github.com/IlliniHyperloopComputing/Pod/projects/6)
   * Desktop with large monitor
   * Change UI to fit larger monitor
   * Measure Control Latency
