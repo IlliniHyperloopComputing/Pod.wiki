@@ -48,7 +48,7 @@
   * 12V li-ion battery
   * Fuses
   * Vibration test 
-  * Vacuum Test
+  * Vacuum Test4
   * Chasis grounding
 * Misc.
   * Setup proper website 
