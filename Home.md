@@ -7,8 +7,8 @@
   * [Changes/ rewrite Server Thread](https://github.com/IlliniHyperloopComputing/Pod/wiki/Central-Computing#rewrite-server-thread)
   * [Logging data](https://github.com/IlliniHyperloopComputing/Pod/projects/4)
   * [Simulation of data](https://github.com/IlliniHyperloopComputing/Pod/wiki/Central-Computing#create-simulation-suite)
-  * [Measuring Network use](https://github.com/IlliniHyperloopComputing/Pod/wiki/Central-Computing#measure-network-use)
-  * [Measuring Control latency](https://github.com/IlliniHyperloopComputing/Pod/wiki/Central-Computing#measure-control-latency)
+  * [Measuring Network use](https://github.com/IlliniHyperloopComputing/Pod/projects/5)
+  * [Measuring Control latency](https://github.com/IlliniHyperloopComputing/Pod/projects/5)
 * LabVIEW
   * Desktop with large monitor
   * Change UI to fit larger monitor
